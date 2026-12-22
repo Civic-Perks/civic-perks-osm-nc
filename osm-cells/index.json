@@ -1,25 +1,25 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-07T19:48:21.955Z",
+ "at": "2026-12-22T09:33:06.348Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
  "counts": {
   "cities": 0,
   "placesRead": 0,
-  "places": 20697,
-  "cells": 2389,
+  "places": 20699,
+  "cells": 2390,
   "withoutKind": 0,
   "droppedByCellCap": 0,
   "unchangedCells": 0,
   "countries": 1,
-  "placesFromCountries": 20697
+  "placesFromCountries": 20699
  },
  "countries": [
   "NC"
  ],
  "grid": "0.01 degrees; a file is named south,west,north,east",
- "largestBytes": 48871,
+ "largestBytes": 48873,
  "largestFile": "-22.28,166.44,-22.27,166.45.json",
  "maxBytes": 1000000,
  "merged": false

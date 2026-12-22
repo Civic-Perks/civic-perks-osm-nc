@@ -4,31 +4,33 @@
   "iso": "NC",
   "name": "New Caledonia"
  },
- "at": "2026-12-07T19:48:20Z",
+ "at": "2026-12-22T09:33:04Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 20697,
+ "count": 20699,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 13055,
-   "bytes": 899784,
+   "count": 13054,
+   "bytes": 899742,
    "south": -22.9655,
-   "north": -22.194
+   "north": -22.1941
   },
   {
    "file": "places/part-0002.json",
-   "count": 7642,
-   "bytes": 542045,
-   "south": -22.194,
+   "count": 7645,
+   "bytes": 542241,
+   "south": -22.1941,
    "north": -18.0038
   }
  ],
- "bytes": 1441829,
+ "bytes": 1441983,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 615,
   "parts": [
    {
@@ -39,12 +41,19 @@
     "north": -18.3881
    }
   ],
-  "bytes": 44140,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 44140
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T09:33:04Z",
+  "count": 1140,
+  "routes": 40,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-nc",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 2389
+ "cells": 2390
 }

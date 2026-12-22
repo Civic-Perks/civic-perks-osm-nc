@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "NC",
+  "name": "New Caledonia"
+ },
+ "at": "2026-12-22T09:33:04Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1140,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 1140,
+   "bytes": 123624,
+   "south": -22.3324,
+   "north": -20.451
+  }
+ ],
+ "bytes": 123624,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 40,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 40,
+    "bytes": 34713
+   }
+  ],
+  "bytes": 34713,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
